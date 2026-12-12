@@ -123,7 +123,7 @@ void print_json_summary(cJSON *response, const char *reasoning,
         cJSON_AddNumberToObject(usage, "input_tokens", 0);
         cJSON_AddNumberToObject(usage, "output_tokens", 0);
     }
-    text = cJSON_Print(result);
+    text = cJSON_PrintUnformatted(result);
     cJSON_Delete(result);
     if (!text)
         die("out of memory");
