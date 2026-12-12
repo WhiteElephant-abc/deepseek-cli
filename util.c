@@ -53,7 +53,7 @@ _Noreturn void usage_error(const char *fmt, ...)
     vfprintf(stderr, fmt, ap);
     fputc('\n', stderr);
     va_end(ap);
-    fputs("Try 'deepseek --help' for more information.\n", stderr);
+    fputs("see 'deepseek --help' for usage\n", stderr);
     exit(2);
 }
 

@@ -224,7 +224,7 @@ static void init_config(Config *config, const char *path)
         base_url = prompt_value(tty, "API base URL", DEFAULT_ENDPOINT, 0);
         if (has_http_prefix(base_url))
             break;
-        fprintf(tty, "Invalid URL, expected http:// or https://.\n");
+        fprintf(tty, "invalid URL, expected http:// or https://\n");
         free(base_url);
     }
     model = prompt_value(tty, "Model", DEFAULT_MODEL, 0);
@@ -234,7 +234,7 @@ static void init_config(Config *config, const char *path)
     config->model = model;
     config->api_key = api_key;
     write_config(path, config);
-    fprintf(stderr, "Saved configuration to %s\n", path);
+    fprintf(stderr, "saved configuration to %s\n", path);
 }
 
 void ensure_config(Config *config)
